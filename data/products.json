@@ -1,0 +1,9 @@
+{
+  "success": true,
+  "data": [
+    { "id": 101, "name": "Wireless Headphones", "price": 2499, "category": "Electronics", "rating": 4.5, "stock": 32 },
+    { "id": 102, "name": "Bluetooth Speaker", "price": 1799, "category": "Electronics", "rating": 4.2, "stock": 12 },
+    { "id": 103, "name": "Organic Almonds 500g", "price": 589, "category": "Grocery", "rating": 4.8, "stock": 54 },
+    { "id": 104, "name": "Men's Running Shoes", "price": 2199, "category": "Footwear", "rating": 4.1, "stock": 8 }
+  ]
+}
